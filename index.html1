@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Personal Information</title>
+</head>
+<body>
+
+    <h1>Personal Information</h1>
+
+    <p><b>Name:</b> Shristi Kumari</p>
+    <p><b>Age:</b> 20 Years</p>
+    <p><b>Date of Birth:</b> 20 May 2004</p>
+    <p><b>Gender:</b> Female</p>
+    <p><b>Address:</b> Ranchi, Jharkhand</p>
+    <p><b>Phone:</b> 9693179087</p>
+    <p><b>Email:</b> shristi@example.com</p>
+
+    
+
+</body>
+</html>

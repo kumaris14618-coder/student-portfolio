@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+</head>
+<body>
+    <div class="container">
+         <h1>My personal details</h1>
+         <p><strong>Name:</strong> Shristi kumari</p>
+         <p><strong>Email:</strong> john.doe@example.com</p>
+        <p><strong>Phone:</strong> +91-9876543210</p>
+        <p><strong>Address:</strong> 123 Main Street, City, Country</p>
+        <p><strong>About Me:</strong> I am a web developer passionate about creating clean and user-friendly websites.</p>
+    </div>
+</body>
+</html>
+
